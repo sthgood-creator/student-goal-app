@@ -10,15 +10,6 @@ export function renderLoginPage() {
           <p class="card-subtitle">학생 목표 설정 앱</p>
         </div>
 
-        <div class="alert alert-info">
-          <span class="alert-icon">ℹ️</span>
-          <div>
-            <strong>처음 사용하시나요?</strong><br>
-            첫 로그인 시 Google 계정 인증이 필요합니다. 
-            한 번 인증하시면 <strong>다음부터는 이 화면에서 바로 로그인</strong>할 수 있습니다.
-          </div>
-        </div>
-
         <form id="loginForm">
           <div class="form-group">
             <label class="form-label">소속</label>

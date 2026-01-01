@@ -1,0 +1,17 @@
+{
+    "name": "student-goal-app",
+    "version": "1.0.0",
+    "description": "학생 목표 설정 웹 애플리케이션",
+    "type": "module",
+    "scripts": {
+        "dev": "vercel dev",
+        "build": "echo 'Build complete'",
+        "deploy": "vercel"
+    },
+    "dependencies": {
+        "googleapis": "^128.0.0"
+    },
+    "devDependencies": {
+        "vercel": "^33.0.0"
+    }
+}

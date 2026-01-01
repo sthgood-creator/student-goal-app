@@ -11,3 +11,8 @@
 # Environment
 .env
 .env.local
+
+# Service Account (중요: GitHub에 업로드하지 않음)
+service-account-key.json
+
+.vercel
