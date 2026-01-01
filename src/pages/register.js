@@ -10,6 +10,16 @@ export function renderRegisterPage() {
           <p class="card-subtitle">학생 목표 설정 앱에 오신 것을 환영합니다</p>
         </div>
 
+        <div class="alert alert-info">
+          <span class="alert-icon">ℹ️</span>
+          <div>
+            <strong>Google 계정 로그인 안내</strong><br>
+            이 앱은 Google Sheets를 사용하여 데이터를 저장합니다. 
+            등록 후 <strong>한 번만 Google 계정으로 로그인</strong>하시면 
+            이후에는 학번과 암호로 바로 사용할 수 있습니다.
+          </div>
+        </div>
+
         <div class="alert alert-warning">
           <span class="alert-icon">⚠️</span>
           <div>

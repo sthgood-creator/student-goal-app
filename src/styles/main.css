@@ -11,7 +11,7 @@
   --success-color: hsl(145, 65%, 50%);
   --error-color: hsl(0, 70%, 60%);
   --warning-color: hsl(40, 90%, 60%);
-  
+
   /* 배경 및 텍스트 */
   --bg-primary: hsl(0, 0%, 100%);
   --bg-secondary: hsl(220, 25%, 97%);
@@ -19,36 +19,36 @@
   --text-primary: hsl(220, 20%, 15%);
   --text-secondary: hsl(220, 15%, 40%);
   --text-muted: hsl(220, 10%, 60%);
-  
+
   /* 그라데이션 */
   --gradient-primary: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
   --gradient-accent: linear-gradient(135deg, var(--accent-color), var(--secondary-color));
   --gradient-bg: linear-gradient(135deg, hsl(220, 25%, 98%), hsl(240, 30%, 95%));
-  
+
   /* 그림자 */
   --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
   --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
   --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
   --shadow-xl: 0 12px 40px rgba(0, 0, 0, 0.15);
-  
+
   /* 간격 */
   --spacing-xs: 0.5rem;
   --spacing-sm: 1rem;
   --spacing-md: 1.5rem;
   --spacing-lg: 2rem;
   --spacing-xl: 3rem;
-  
+
   /* 둥근 모서리 */
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 16px;
   --radius-xl: 24px;
-  
+
   /* 트랜지션 */
   --transition-fast: 150ms ease;
   --transition-base: 250ms ease;
   --transition-slow: 350ms ease;
-  
+
   /* 폰트 */
   --font-primary: 'Inter', 'Noto Sans KR', sans-serif;
 }
@@ -101,6 +101,7 @@ body {
     opacity: 0;
     transform: translateY(20px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -321,6 +322,12 @@ body {
   color: hsl(145, 50%, 25%);
 }
 
+.alert-info {
+  background: hsla(210, 80%, 95%, 1);
+  border-left: 4px solid hsl(210, 80%, 55%);
+  color: hsl(210, 50%, 30%);
+}
+
 .alert-icon {
   font-size: 1.25rem;
   flex-shrink: 0;
@@ -433,19 +440,19 @@ body {
   html {
     font-size: 14px;
   }
-  
+
   .page {
     max-width: 100%;
   }
-  
+
   .card {
     padding: var(--spacing-md);
   }
-  
+
   .card-title {
     font-size: 1.5rem;
   }
-  
+
   .stats-value {
     font-size: 2.5rem;
   }
@@ -459,13 +466,29 @@ body {
   text-align: center;
 }
 
-.mt-sm { margin-top: var(--spacing-sm); }
-.mt-md { margin-top: var(--spacing-md); }
-.mt-lg { margin-top: var(--spacing-lg); }
+.mt-sm {
+  margin-top: var(--spacing-sm);
+}
 
-.mb-sm { margin-bottom: var(--spacing-sm); }
-.mb-md { margin-bottom: var(--spacing-md); }
-.mb-lg { margin-bottom: var(--spacing-lg); }
+.mt-md {
+  margin-top: var(--spacing-md);
+}
+
+.mt-lg {
+  margin-top: var(--spacing-lg);
+}
+
+.mb-sm {
+  margin-bottom: var(--spacing-sm);
+}
+
+.mb-md {
+  margin-bottom: var(--spacing-md);
+}
+
+.mb-lg {
+  margin-bottom: var(--spacing-lg);
+}
 
 .flex {
   display: flex;
